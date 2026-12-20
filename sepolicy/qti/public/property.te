@@ -12,4 +12,3 @@ system_public_prop(system_oplus_touch_prop)
 
 # Version
 system_vendor_config_prop(system_oplus_project_prop)
-system_public_prop(surfaceflinger_idle_timer_prop)
